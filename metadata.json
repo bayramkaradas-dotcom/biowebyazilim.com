@@ -1,0 +1,6 @@
+{
+  "name": "Strata AI",
+  "description": "Trustworthy AI infrastructure, built up layer by layer. Verified data, evaluations, and adversarial audits for frontier model teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
